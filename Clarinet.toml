@@ -1,0 +1,38 @@
+[project]
+name = 'Grant-Distribution-DAO'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Grant-Distribution-DAO]
+path = 'contracts/Grant-Distribution-DAO.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.impact-scoring]
+path = 'contracts/impact-scoring.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.proposal-categories]
+path = 'contracts/proposal-categories.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.proposal-amendments]
+path = 'contracts/proposal-amendments.clar'
+clarity_version = 3
+epoch = 3.1
+
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
