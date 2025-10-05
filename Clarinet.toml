@@ -18,6 +18,12 @@ epoch = 3.1
 path = 'contracts/proposal-categories.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.proposal-amendments]
+path = 'contracts/proposal-amendments.clar'
+clarity_version = 3
+epoch = 3.1
+
 [repl.analysis]
 passes = ['check_checker']
 
